@@ -22,3 +22,11 @@ For example, in the example project, using the repository located at 'https://gi
             "Java"
         ]
     }
+
+This file contains multiple pieces of key information:
+* `global code repository` refers to the online git repository that is to be downloaded and run as the main project.
+* `language extensions` refers to the different languages that may be used in the project with the appropriate source code extensions.
+* `last update commit` refers to the last commit id from the git repository during the last pull request.
+* `local code repository` refers to the location of the local copy of the git repository.
+* `main file` refers to the source file containing the main method / initializing code.
+* `project languages` refers to the languages used in the project. This sometimes but rarely differs from the list of languages in `language extensions`. 
