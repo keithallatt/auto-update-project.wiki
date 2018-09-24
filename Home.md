@@ -15,7 +15,7 @@ For example, in the example project, using the repository located at 'https://gi
                 ".py"
             ]
         },
-        "last update commit": "",
+        "last update commit": "bbdadc6e9a9d7c8823d883a106782c117d585658\n",
         "local code repository": "./repo",
         "main file": "Slash.java",
         "project languages": [
