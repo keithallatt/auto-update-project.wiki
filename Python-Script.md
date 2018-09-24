@@ -1,0 +1,1 @@
+The Python 3.* script is designed to update the `properties.json` file as well as pull 
