@@ -4,7 +4,7 @@ This project started off as a Python 3.* script using a JSON file to control whi
 
 For example, in the example project, using the repository located at 'https://github.com/keithallatt/repo', there is a JSON file:
 
-`
+
     {
         "global code repository": "https://github.com/keithallatt/repo.git",
         "language extensions": {
@@ -22,4 +22,3 @@ For example, in the example project, using the repository located at 'https://gi
             "Java"
         ]
     }
-`
