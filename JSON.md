@@ -16,7 +16,7 @@
         ]
     }
 
-This file must exists in every implementation of this project, and must define all the following fields.
+This interface relies on a JSON file to define key pieces of information, rather than relying on passively finding them, hard coding, or using the system arguments / parameter values. This file must exists in every implementation of this project, and must define all the following fields.
 
 This file contains multiple pieces of key information:
 * `global code repository` refers to the online git repository that is to be downloaded and run as the main project.
