@@ -1,4 +1,4 @@
-In the example project, using the repository located at 'https://github.com/keithallatt/repo', there is a JSON file:
+In any project implementing this interface, there must be a JSON file:
 
     {
         "global code repository": "https://github.com/keithallatt/repo.git",
