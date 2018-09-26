@@ -12,7 +12,7 @@ In the example project, using the repository located at 'https://github.com/keit
         },
         "last update commit": "bbdadc6e9a9d7c8823d883a106782c117d585658\n",
         "local code repository": "./repo",
-        "main file": "Slash.java",
+        "main file": "java_class.java",
         "project languages": [
             "Java"
         ]
