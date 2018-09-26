@@ -1,5 +1,3 @@
-In any project implementing this interface, there must be a JSON file:
-
     {
         "global code repository": "https://github.com/keithallatt/repo.git",
         "language extensions": {
