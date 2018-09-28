@@ -4,4 +4,4 @@ Running this code as a standalone project refers to supplying the program with a
 
 ## As Command Line Project
 
-Running this code as a command line project refers to using a terminal / unix shell command line to control this interface. Through the command line, options can be passed through, such as "--help", "--quiet", "--headless", and "--no-run".
+Running this code as a command line project refers to using a terminal / unix shell command line to control this interface. Through the command line, options can be passed through, such as `--help` / `-h`, `--quiet` / `-q`, `--headless` / `-x`, and `--no-run` / `-n`.
